@@ -11,7 +11,7 @@ It also keeps track of how many steps(nodes in this case) certain algorithm take
 Tech stack used - HTML, CSS, Bootstrap, ReactJS   
 
 # Access site at
-https://tyagimanu17.github.io/PathVisualizer
+https://tyagimanu17.github.io/PathVisualizerGraph
 
 # Overview of Algorithms used 
 
